@@ -11,6 +11,10 @@ add_executable(cv4 main.c
         src/ch_str.c
         src/ch_list.c
         src/ch_hex.c
+        src/ch_frame.c
+        src/ch_net.c
+        src/ch_conn.c
+        include/ch_conn.h
 )
 
 add_executable(test_str

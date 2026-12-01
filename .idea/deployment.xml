@@ -2,13 +2,12 @@
 <project version="4">
   <component name="PublishConfigData" serverName="frios" remoteFilesAllowedToDisappearOnAutoupload="false">
     <serverData>
-      <paths name="Remote Host (cfaf458d-0ab1-44c9-94ff-94a7e2fd4fca)">
+      <paths name="Remote Host (46329981-9aac-448b-bc17-2ab198e130da)">
         <serverdata>
           <mappings>
-            <mapping deploy="/tmp/tmp.sT6Q8MaM6K/UdSP" local="$PROJECT_DIR$" />
+            <mapping deploy="/tmp/tmp.EPGrkjp2qG/UdSP" local="$PROJECT_DIR$" />
           </mappings>
           <excludedPaths>
-            <excludedPath local="true" path="$PROJECT_DIR$/cmake-build-debug" />
             <excludedPath local="true" path="$PROJECT_DIR$/cmake-build-debug" />
           </excludedPaths>
         </serverdata>
@@ -16,7 +15,7 @@
       <paths name="frios">
         <serverdata>
           <mappings>
-            <mapping deploy="/UdSP" local="$PROJECT_DIR$" web="/" />
+            <mapping deploy="/projekt" local="$PROJECT_DIR$" web="/" />
           </mappings>
         </serverdata>
       </paths>

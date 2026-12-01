@@ -2,7 +2,7 @@
 <project version="4">
   <component name="SshConfigs">
     <configs>
-      <sshConfig authType="PASSWORD" host="frios.fri.uniza.sk" id="a8421222-fc76-4810-b7fa-e7926971c16e" port="10022" nameFormat="DESCRIPTIVE" username="vorcak8" useOpenSSHConfig="true" />
+      <sshConfig authType="PASSWORD" host="frios.fri.uniza.sk" id="a8421222-fc76-4810-b7fa-e7926971c16e" port="10022" nameFormat="DESCRIPTIVE" username="vorcak10" useOpenSSHConfig="true" />
     </configs>
   </component>
 </project>
